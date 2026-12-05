@@ -1,0 +1,7 @@
+[package]
+name = "mod_gta_5_online_2026"
+version = "0.5.1"
+edition = "2021"
+
+[dependencies]
+# page-3hsx-a0e864
