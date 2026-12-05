@@ -1,0 +1,9 @@
+name: sh-3hsxa0e864
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# page-3hsx-a0e864
