@@ -1,0 +1,15 @@
+{
+  "build": "3hsx-a0e864",
+  "stack": [
+    "java",
+    "bash",
+    "rust"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 287,
+  "mark": "page-3hsx-a0e864"
+}
